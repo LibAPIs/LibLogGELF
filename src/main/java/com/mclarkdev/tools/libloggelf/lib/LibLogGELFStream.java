@@ -37,7 +37,7 @@ public class LibLogGELFStream extends LibLogTCPStream {
 
 				// Send the log message
 				out.write(message.getBytes());
-				out.write((byte) 0xfffffffe);
+				out.write((byte) 0x00);
 				out.flush();
 			}
 			return true;

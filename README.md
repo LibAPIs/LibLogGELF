@@ -10,7 +10,7 @@ Include the library in your project by adding the following dependency to your p
 <dependency>
 	<groupId>com.mclarkdev.tools</groupId>
 	<artifactId>libloggelf</artifactId>
-	<version>1.6.1</version>
+	<version>1.6.5</version>
 </dependency>
 ```
 
@@ -21,7 +21,7 @@ Simply register the handler and add a new stream to LOG_STREAMS;
 Edit environment variables to add new stream.
 
 ```
-LOG_STREAMS=console:/;gelf://127.0.0.1:9904
+LOG_STREAMS=console:/;gelf://127.0.0.1:9904/MyApp
 ```
 
 Register the handler in code.
