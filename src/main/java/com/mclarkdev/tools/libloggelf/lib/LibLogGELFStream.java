@@ -8,6 +8,11 @@ import java.net.UnknownHostException;
 import com.mclarkdev.tools.liblog.LibLog;
 import com.mclarkdev.tools.liblog.lib.LibLogTCPStream;
 
+/**
+ * LibLogGELF // LibLogGELFStream
+ * 
+ * @author Matthew R. Clark (MClarkDev.com, 2021-2026)
+ */
 public class LibLogGELFStream extends LibLogTCPStream {
 
 	public LibLogGELFStream(URI uri) throws UnknownHostException {

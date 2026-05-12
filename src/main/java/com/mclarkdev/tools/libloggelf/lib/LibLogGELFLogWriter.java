@@ -10,6 +10,8 @@ import com.mclarkdev.tools.liblog.lib.LibLogMessage;
 
 /**
  * LibLogGELF // LibLogGELFLogWriter
+ * 
+ * @author Matthew R. Clark (MClarkDev.com, 2021-2026)
  */
 public class LibLogGELFLogWriter extends LibLogCachedLogWriter {
 
