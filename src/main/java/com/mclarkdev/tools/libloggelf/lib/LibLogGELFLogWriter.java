@@ -25,7 +25,7 @@ public class LibLogGELFLogWriter extends LibLogCachedLogWriter {
 		super(uri, new LibLogGELFStream(uri));
 
 		String path = uri.getPath();
-		this.appName = (path != null) ? path.trim().substring(1) : "JavaApp";
+		this.appName = (path != null && path.length() > 1) ? path.substring(1) : "JavaApp";
 	}
 
 	@Override
