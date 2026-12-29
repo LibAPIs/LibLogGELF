@@ -15,15 +15,22 @@ import com.mclarkdev.tools.liblog.lib.LibLogTCPStream;
  */
 public class LibLogGELFStream extends LibLogTCPStream {
 
+	/**
+	 * Resolves the host and defers the TCP connection until the first write.
+	 *
+	 * @param uri destination URI with host and TCP port
+	 * @throws UnknownHostException if host resolution fails
+	 */
 	public LibLogGELFStream(URI uri) throws UnknownHostException {
 		super(uri);
 	}
 
 	/**
-	 * Write a message to the log server.
-	 * 
-	 * @param message
-	 * @return
+	 * Connects as needed and flushes one message followed by a zero byte.
+	 * A failed write disconnects the socket so a later attempt can reconnect.
+	 *
+	 * @param message serialized GELF message without a terminator
+	 * @return {@code true} after a local flush, or {@code false} on connection or write failure
 	 */
 	@Override
 	public boolean write(String message) {
